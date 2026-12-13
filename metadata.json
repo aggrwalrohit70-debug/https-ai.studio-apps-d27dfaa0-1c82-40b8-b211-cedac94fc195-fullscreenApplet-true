@@ -1,0 +1,6 @@
+{
+  "name": "RS CAR PARTS",
+  "description": "Original car spare parts specialist at PS Jain Motor Market, Kashmere Gate, Delhi. Browse spare part categories and send structured WhatsApp enquiries across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
